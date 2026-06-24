@@ -1,0 +1,9 @@
+{
+  "courses": [
+    {
+      "id": "genai-101",
+      "title": "Generative AI Foundations",
+      "lessonCount": 10
+    }
+  ]
+}

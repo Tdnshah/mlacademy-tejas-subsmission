@@ -1,0 +1,1 @@
+This lesson is about packaging repeated instructions into a reusable assistant instead of re-typing them. It builds a meeting-notes assistant that pulls decisions and owners from a transcript and formats them consistently, and it advises versioning prompts: date each change and keep the old version until the new one proves itself.
